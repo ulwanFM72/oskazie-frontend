@@ -18,7 +18,11 @@ import logoOsis from '@/assets/logo-osis.png';
     </main>
 
     <footer class="osk-public-footer">
-      <small class="text-muted">&copy; OSIS {{ SCHOOL_NAME }}</small>
+      <small class="text-muted">
+        &copy; 2026 - 2027
+        <a href="https://www.instagram.com/ulwan_fm?dmpr=MXZpZzE5N2t4a3htdg==" target="_blank" rel="noopener noreferrer" class="text-muted fw-semibold text-decoration-none">Ulwan</a>
+        | All Rights Reserved.
+      </small>
     </footer>
   </div>
 </template>
