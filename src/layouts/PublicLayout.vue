@@ -6,7 +6,9 @@ import logoOsis from '@/assets/logo-osis.png';
 <template>
   <div class="osk-public">
     <header class="osk-public-header">
-      <img :src="logoOsis" class="osk-logo" alt="Logo OSIS" />
+      <RouterLink :to="{ name: 'admin-login' }" class="osk-logo-link" aria-label="Masuk administrator">
+        <img :src="logoOsis" class="osk-logo" alt="Logo OSIS" />
+      </RouterLink>
       <div>
         <div class="fw-bold lh-1">{{ APP_NAME }}</div>
         <small class="text-muted">Pemilihan Ketua &amp; Wakil Ketua OSIS {{ SCHOOL_NAME }}</small>
